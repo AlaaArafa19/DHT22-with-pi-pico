@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "author": "Alaa Mohammed",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-pi-pico",
+      "id": "pico",
+      "top": 16.05,
+      "left": -217.2,
+      "attrs": { "env": "micropython-20260406-v1.28.0" }
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": 19.5,
+      "left": 100.2,
+      "attrs": { "temperature": "15.9", "humidity": "67.5" }
+    }
+  ],
+  "connections": [
+    [ "dht1:VCC", "pico:3V3", "red", [ "v9.6", "h-28.8", "v-67.2", "h-144" ] ],
+    [ "dht1:GND", "pico:GND.5", "black", [ "v0" ] ],
+    [ "dht1:SDA", "pico:GP17", "green", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
